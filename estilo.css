@@ -1,0 +1,271 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#18975c;
+color:#333;
+}
+
+.calentamiento-global{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+}
+
+.logo h2{
+color:#2e7d32;
+}
+
+.menu a{
+margin:0 10px;
+text-decoration:none;
+color:#333;
+}
+
+.boton{
+background:#2ecc71;
+padding:10px 18px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.sesion2{
+height:350px;
+background:url("img/img.bosque.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 10%;
+}
+
+.Portada h1{
+color:white;
+font-size:40px;
+}
+
+.Portada h3{
+color:white;
+}
+
+.sesion3{
+padding:60px 10%;
+}
+
+.Contexto{
+margin-top:10px;
+}
+
+.sesion4{
+display:flex;
+justify-content:space-between;
+padding:60px 10%;
+background:#e8f5e9;
+}
+
+.Tarjeta{
+background:white;
+padding:15px;
+margin-top:15px;
+border-radius:8px;
+}
+
+.simulacion{
+width:300px;
+height:150px;
+border:2px dashed #8bc34a;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.sesion5{
+padding:60px 10%;
+}
+
+.causa{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.causa img{
+width:350px;
+border-radius:10px;
+}
+
+.sesion6{
+padding:60px 10%;
+}
+
+.deforestacion{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.deforestacion img{
+width:350px;
+border-radius:10px;
+}
+
+.sesion7{
+padding:60px 10%;
+}
+
+.agricultura{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.agricultura img{
+width:350px;
+border-radius:10px;
+}
+
+.sesion8{
+background:#0d3d1f;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.accion form{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:15px;
+margin-top:20px;
+} 
+
+.accion input{
+width:300px;
+padding:12px;
+border:none;
+border-radius:5px;
+}
+
+.accion select{
+width:300px;
+padding:12px;
+border:none;
+border-radius:5px;
+}
+
+.accion button{
+padding:12px 25px;
+border:none;
+background:#2ecc71;
+color:white;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+/* TABLET */
+
+@media (max-width:1024px){
+
+.calentamiento-global{
+flex-direction:column;
+gap:15px;
+text-align:center;
+}
+
+.menu{
+margin-top:10px;
+}
+
+.causa{
+flex-direction:column;
+text-align:center;
+}
+
+.deforestacion{
+flex-direction:column;
+text-align:center;
+}
+
+.agricultura{
+flex-direction:column;
+text-align:center;
+}
+
+.causa img,
+.deforestacion img,
+.agricultura img{
+width:80%;
+}
+
+}
+
+/* CELULAR */
+
+@media (max-width:768px){
+
+.calentamiento-global{
+flex-direction:column;
+text-align:center;
+}
+
+.menu{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.sesion2{
+height:250px;
+padding:20px;
+}
+
+.Portada h1{
+font-size:28px;
+}
+
+.Portada h3{
+font-size:16px;
+}
+
+.sesion4{
+flex-direction:column;
+gap:30px;
+}
+
+.simulacion{
+width:100%;
+}
+
+.causa,
+.deforestacion,
+.agricultura{
+flex-direction:column;
+text-align:center;
+}
+
+.causa img,
+.deforestacion img,
+.agricultura img{
+width:100%;
+}
+
+.accion{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.accion button{
+margin-left:0;
+margin-top:10px;
+}
+
+}
